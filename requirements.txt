@@ -1,6 +1,6 @@
 fastapi>=0.162.7
 uvicorn[standard]>=0.54.0
-pydantic>=2.14.3
+pydantic>=2.14.4
 groq>=1.7.0
 weaviate-client>=4.24.1
 python-dotenv>=1.2.3
